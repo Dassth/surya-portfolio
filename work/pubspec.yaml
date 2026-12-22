@@ -1,0 +1,11 @@
+name: surya_work
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  fonts:
+    - family: Space
+      fonts:
+        - asset: SpaceGrotesk_700Bold.ttf
